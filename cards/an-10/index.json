@@ -1,0 +1,394 @@
+{
+"volume": "기초해석학 기말 10-11장 고차원의 변수변환과 감마함수 베타함수",
+"order": 100,
+"chapter": "10",
+"title": "중적분의 변수변환: 고차원의 경우 (重積分の変数変換：高次元の場合)",
+"subject": "kiso_kaiseki",
+"dir": "an-10",
+"cards": [
+{
+"id": "ex-10-2A",
+"num": "10-2A",
+"kind": "예제",
+"title": "예제 10-2A ｜ [계산: 값·범위 구하기] 새 변수가 먼저 주어졌을 때: 두 방법 ★☆☆ 핵심",
+"type": "",
+"saiten": true
+},
+{
+"id": "ex-10-2C",
+"num": "10-2C",
+"kind": "예제",
+"title": "예제 10-2C ｜ [번역: 사고→수학·답안] 3변수의 야코비안과 배율 ★☆☆",
+"type": "",
+"saiten": true
+},
+{
+"id": "ex-10-2D",
+"num": "10-2D",
+"kind": "예제",
+"title": "예제 10-2D ｜ [번역: 답안→사고·수학] 답안의 한 줄을 읽기 ★☆☆",
+"type": "",
+"saiten": true
+},
+{
+"id": "ex-10-2E",
+"num": "10-2E",
+"kind": "예제",
+"title": "예제 10-2E ｜ [번역: 부정] ‘$W$에서 1대1’과 ‘$W$에서 $J\\neq0$’의 부정 ★☆☆",
+"type": "",
+"saiten": true
+},
+{
+"id": "ex-10-8",
+"num": "10-8",
+"kind": "예제",
+"title": "예제 10-8 ｜ [답안 읽기] $\\iiint_P(x+y+z)\\,dxdydz$ ★★☆ 핵심",
+"type": "",
+"saiten": true
+},
+{
+"id": "ex-10-8B",
+"num": "10-8B",
+"kind": "예제",
+"title": "예제 10-8B ｜ [틀 채우기] $\\iiint_P(x+y)(y+z)(z+x)\\,dxdydz$ ★☆☆",
+"type": "",
+"saiten": true
+},
+{
+"id": "ex-10-8C",
+"num": "10-8C",
+"kind": "예제",
+"title": "예제 10-8C ｜ [표현 고르기] 3중적분의 변수변환의 답안에 쓰는 표현 ★☆☆",
+"type": "",
+"saiten": true
+},
+{
+"id": "ex-10-8D",
+"num": "10-8D",
+"kind": "예제",
+"title": "예제 10-8D ｜ [생각 잇기] $\\iiint_V(x-y)e^{x+y+z}\\,dxdydz$ ★★☆",
+"type": "",
+"saiten": true
+},
+{
+"id": "ex-10-9",
+"num": "10-9",
+"kind": "예제",
+"title": "예제 10-9 ｜ [백지 쓰기] $\\iiint_V(x+y+z)e^{x-y}\\,dxdydz$ ★★☆ 핵심",
+"type": "",
+"saiten": true
+},
+{
+"id": "ex-10-9A",
+"num": "10-9A",
+"kind": "예제",
+"title": "예제 10-9A ｜ [채점해 보기] 두 곳이 틀린 답안 ★★☆",
+"type": "",
+"saiten": true
+},
+{
+"id": "ex-10-9B",
+"num": "10-9B",
+"kind": "예제",
+"title": "예제 10-9B ｜ [답안 고치기: 표현] 표현만 틀린 답안 ★★☆",
+"type": "",
+"saiten": true
+},
+{
+"id": "pr-10-11",
+"num": "10-11",
+"kind": "연습",
+"title": "연습 10-11",
+"type": "다시 쓰기",
+"saiten": true
+},
+{
+"id": "pr-10-14",
+"num": "10-14",
+"kind": "연습",
+"title": "연습 10-14",
+"type": "B, 정리·결론 활용: 값 구하기",
+"saiten": true
+},
+{
+"id": "ex-10-14",
+"num": "10-14",
+"kind": "예제",
+"title": "예제 10-14 ｜ [답안 읽기] $\\iiint_Vz\\,dxdydz$, $V:x^2+y^2\\leqq z\\leqq4$ ★★☆ 핵심",
+"type": "",
+"saiten": true
+},
+{
+"id": "ex-10-14B",
+"num": "10-14B",
+"kind": "예제",
+"title": "예제 10-14B ｜ [틀 채우기] $\\iiint_V(x^2+y^2)\\,dxdydz$, $V:x^2+y^2\\leqq z\\leqq4$ ★☆☆",
+"type": "",
+"saiten": true
+},
+{
+"id": "ex-10-14C",
+"num": "10-14C",
+"kind": "예제",
+"title": "예제 10-14C ｜ [생각 잇기] $\\iiint_V\\sqrt{x^2+y^2}\\,dxdydz$, $V:\\sqrt{x^2+y^2}\\leqq z\\leqq1$ ★★☆",
+"type": "",
+"saiten": true
+},
+{
+"id": "ex-10-15",
+"num": "10-15",
+"kind": "예제",
+"title": "예제 10-15 ｜ [백지 쓰기] $\\iiint_V(x^2+y^2)\\,dxdydz$, $V:x^2+y^2\\leqq z\\leqq2-x^2-y^2$ ★★☆ 핵심",
+"type": "",
+"saiten": true
+},
+{
+"id": "ex-10-15A",
+"num": "10-15A",
+"kind": "예제",
+"title": "예제 10-15A ｜ [채점해 보기] 야코비안을 빠뜨린 답안 ★★☆",
+"type": "",
+"saiten": true
+},
+{
+"id": "ex-10-19",
+"num": "10-19",
+"kind": "예제",
+"title": "예제 10-19 ｜ [번역: 사고→수학·답안] 원기둥좌표로 옮기는 문장 ★☆☆",
+"type": "",
+"saiten": true
+},
+{
+"id": "pr-10-19",
+"num": "10-19",
+"kind": "연습",
+"title": "연습 10-19",
+"type": "다시 쓰기",
+"saiten": true
+},
+{
+"id": "pr-10-22",
+"num": "10-22",
+"kind": "연습",
+"title": "연습 10-22",
+"type": "B, 정리·결론 활용: 값 구하기",
+"saiten": true
+},
+{
+"id": "pr-10-25",
+"num": "10-25",
+"kind": "연습",
+"title": "연습 10-25",
+"type": "B, 정리·결론 활용: 값 구하기",
+"saiten": true
+},
+{
+"id": "ex-10-22",
+"num": "10-22",
+"kind": "예제",
+"title": "예제 10-22 ｜ [답안 읽기] $\\iiint_D(x^2+y^2+z^2)\\,dxdydz$ ★★☆ 핵심 (교재 問題 5.2-3 (2))",
+"type": "",
+"saiten": true
+},
+{
+"id": "ex-10-22B",
+"num": "10-22B",
+"kind": "예제",
+"title": "예제 10-22B ｜ [틀 채우기] $\\iiint_Dz\\,dxdydz$, $D$는 반구 ★☆☆",
+"type": "",
+"saiten": true
+},
+{
+"id": "ex-10-22C",
+"num": "10-22C",
+"kind": "예제",
+"title": "예제 10-22C ｜ [표현 고르기] 공간의 극좌표의 답안에 쓰는 표현 ★☆☆",
+"type": "",
+"saiten": true
+},
+{
+"id": "ex-10-23",
+"num": "10-23",
+"kind": "예제",
+"title": "예제 10-23 ｜ [생각 잇기] $\\iiint_Dx\\,dxdydz$, $D=B_{3,a}^+$ ★★☆ 핵심 (교재 問題 5.2-3 (1))",
+"type": "",
+"saiten": true
+},
+{
+"id": "ex-10-24",
+"num": "10-24",
+"kind": "예제",
+"title": "예제 10-24 ｜ [백지 쓰기] $\\iiint_D\\frac{dxdydz}{(x^2+y^2+z^2)^m}$, $D$는 구껍질 ★★☆ 핵심",
+"type": "",
+"saiten": true
+},
+{
+"id": "ex-10-24A",
+"num": "10-24A",
+"kind": "예제",
+"title": "예제 10-24A ｜ [채점해 보기] 범위와 끝점에 결함이 있는 답안 ★★☆",
+"type": "",
+"saiten": true
+},
+{
+"id": "ex-10-24B",
+"num": "10-24B",
+"kind": "예제",
+"title": "예제 10-24B ｜ [답안 고치기: 표현] 표현만 틀린 답안 ★★☆",
+"type": "",
+"saiten": true
+},
+{
+"id": "ex-10-25",
+"num": "10-25",
+"kind": "예제",
+"title": "예제 10-25 ｜ [정리·결론 활용: 값 구하기] $\\theta$의 범위가 열쇠인 적분 ★★☆ 핵심",
+"type": "",
+"saiten": true
+},
+{
+"id": "ex-10-26A",
+"num": "10-26A",
+"kind": "예제",
+"title": "예제 10-26A ｜ [정리·결론 활용: 값 구하기] 원점을 지나는 구와 심장형의 회전체 ★★☆ (교재 問題 5.4-1 (5))",
+"type": "",
+"saiten": true
+},
+{
+"id": "ex-10-28",
+"num": "10-28",
+"kind": "예제",
+"title": "예제 10-28 ｜ [번역: 사고→수학·답안] 공간의 극좌표로 옮기는 문장 ★☆☆",
+"type": "",
+"saiten": true
+},
+{
+"id": "pr-10-32",
+"num": "10-32",
+"kind": "연습",
+"title": "연습 10-32",
+"type": "다시 쓰기",
+"saiten": true
+},
+{
+"id": "pr-10-35",
+"num": "10-35",
+"kind": "연습",
+"title": "연습 10-35",
+"type": "B, 정리·결론 활용: 값 구하기",
+"saiten": true
+},
+{
+"id": "pr-10-36",
+"num": "10-36",
+"kind": "연습",
+"title": "연습 10-36",
+"type": "B, 정리·결론 활용: 값 구하기",
+"saiten": true
+},
+{
+"id": "pr-10-37",
+"num": "10-37",
+"kind": "연습",
+"title": "연습 10-37",
+"type": "B, 정리·결론 활용: 값 구하기",
+"saiten": true
+},
+{
+"id": "pr-10-39",
+"num": "10-39",
+"kind": "연습",
+"title": "연습 10-39",
+"type": "B, 정리·결론 활용: 값 구하기",
+"saiten": true
+},
+{
+"id": "pr-10-43",
+"num": "10-43",
+"kind": "연습",
+"title": "연습 10-43",
+"type": "B, 백지 쓰기",
+"saiten": true
+},
+{
+"id": "ex-10-31",
+"num": "10-31",
+"kind": "예제",
+"title": "예제 10-31 ｜ [답안 읽기] $\\iiint_{K(a,b,c)}z^2\\,dxdydz$ ★★☆ 핵심",
+"type": "",
+"saiten": true
+},
+{
+"id": "ex-10-31B",
+"num": "10-31B",
+"kind": "예제",
+"title": "예제 10-31B ｜ [틀 채우기] $\\iiint_D(x+y)^2\\,dxdydz$, $D$는 기울어진 타원체 ★★☆",
+"type": "",
+"saiten": true
+},
+{
+"id": "ex-10-31C",
+"num": "10-31C",
+"kind": "예제",
+"title": "예제 10-31C ｜ [생각 잇기] 기울어진 타원체의 부피 ★★☆",
+"type": "",
+"saiten": true
+},
+{
+"id": "ex-10-32",
+"num": "10-32",
+"kind": "예제",
+"title": "예제 10-32 ｜ [백지 쓰기] $\\iiint_D(x+2y)^2\\,dxdydz$, $D:x^2+4xy+8y^2+9z^2\\leqq4$ ★★☆ 핵심",
+"type": "",
+"saiten": true
+},
+{
+"id": "ex-10-37",
+"num": "10-37",
+"kind": "예제",
+"title": "예제 10-37 ｜ [번역: 답안→사고·수학] 2차형식의 답안 문장 ★☆☆",
+"type": "",
+"saiten": true
+},
+{
+"id": "pr-10-46",
+"num": "10-46",
+"kind": "연습",
+"title": "연습 10-46",
+"type": "다시 쓰기",
+"saiten": true
+},
+{
+"id": "pr-10-49",
+"num": "10-49",
+"kind": "연습",
+"title": "연습 10-49",
+"type": "B, 정리·결론 활용: 값 구하기",
+"saiten": true
+},
+{
+"id": "pr-10-50",
+"num": "10-50",
+"kind": "연습",
+"title": "연습 10-50",
+"type": "B, 정리·결론 활용: 값 구하기",
+"saiten": true
+},
+{
+"id": "pr-10-51",
+"num": "10-51",
+"kind": "연습",
+"title": "연습 10-51",
+"type": "B, 정리·결론 활용: 값 구하기",
+"saiten": true
+},
+{
+"id": "pr-10-57",
+"num": "10-57",
+"kind": "연습",
+"title": "연습 10-57",
+"type": "다시 쓰기",
+"saiten": true
+}
+]
+}

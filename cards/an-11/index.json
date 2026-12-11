@@ -1,0 +1,418 @@
+{
+"volume": "기초해석학 기말 10-11장 고차원의 변수변환과 감마함수 베타함수",
+"order": 100,
+"chapter": "11",
+"title": "광의중적분과 감마함수·베타함수 (広義重積分とガンマ関数·ベータ関数)",
+"subject": "kiso_kaiseki",
+"dir": "an-11",
+"cards": [
+{
+"id": "ex-11-2",
+"num": "11-2",
+"kind": "예제",
+"title": "예제 11-2 ｜ [계산: 값·범위 구하기] 감마함수의 값 ★☆☆ 핵심 (교재 例 1, 2, 3)",
+"type": "",
+"saiten": false
+},
+{
+"id": "ex-11-4",
+"num": "11-4",
+"kind": "예제",
+"title": "예제 11-4 ｜ [정리·결론 활용: 값 구하기] 감마함수로 고쳐 값을 구한다 ★★☆ 핵심",
+"type": "",
+"saiten": false
+},
+{
+"id": "ex-11-5",
+"num": "11-5",
+"kind": "예제",
+"title": "예제 11-5 ｜ [답안 읽기] $\\Gamma\\bigl(\\frac12\\bigr)=\\sqrt\\pi$의 답안 ★★☆ 핵심 (교재 定理 5.5.1 (4))",
+"type": "",
+"saiten": true
+},
+{
+"id": "ex-11-5B",
+"num": "11-5B",
+"kind": "예제",
+"title": "예제 11-5B ｜ [틀 채우기] $\\int_0^\\infty x^{2s-1}e^{-x^2}dx=\\frac12\\Gamma(s)$ ★★☆",
+"type": "",
+"saiten": true
+},
+{
+"id": "ex-11-5C",
+"num": "11-5C",
+"kind": "예제",
+"title": "예제 11-5C ｜ [표현 고르기] とおく, とする, をとる, がとれる / より, から / 接続詞 ★☆☆",
+"type": "",
+"saiten": true
+},
+{
+"id": "ex-11-5D",
+"num": "11-5D",
+"kind": "예제",
+"title": "예제 11-5D ｜ [생각 잇기] $\\int_0^\\infty e^{-x^3}dx=\\Gamma\\bigl(\\frac43\\bigr)$ ★★☆",
+"type": "",
+"saiten": true
+},
+{
+"id": "ex-11-5E",
+"num": "11-5E",
+"kind": "예제",
+"title": "예제 11-5E ｜ [백지 쓰기] $\\int_0^1x^{a-1}\\bigl(\\log\\frac1x\\bigr)^{b-1}dx$를 감마함수로 ★★★ 핵심 (교재 問題 5.5-3 (3))",
+"type": "",
+"saiten": true
+},
+{
+"id": "ex-11-5G",
+"num": "11-5G",
+"kind": "예제",
+"title": "예제 11-5G ｜ [답안 고치기: 표현] 감마함수로 고치는 답안 ★☆☆",
+"type": "",
+"saiten": true
+},
+{
+"id": "pr-11-4",
+"num": "11-4",
+"kind": "연습",
+"title": "연습 11-4",
+"type": "정리·결론 활용: 값 구하기, B",
+"saiten": false
+},
+{
+"id": "pr-11-6",
+"num": "11-6",
+"kind": "연습",
+"title": "연습 11-6",
+"type": "서술 증명, B",
+"saiten": true
+},
+{
+"id": "ex-11-7B",
+"num": "11-7B",
+"kind": "예제",
+"title": "예제 11-7B ｜ [정리·결론 활용: 값 구하기] 한 변수가 자연수인 베타함수 ★☆☆ 핵심",
+"type": "",
+"saiten": false
+},
+{
+"id": "ex-11-8A",
+"num": "11-8A",
+"kind": "예제",
+"title": "예제 11-8A ｜ [정리·결론 활용: 값 구하기] 치환으로 베타함수로 고쳐 값을 구한다 ★★☆ 핵심",
+"type": "",
+"saiten": false
+},
+{
+"id": "pr-11-10",
+"num": "11-10",
+"kind": "연습",
+"title": "연습 11-10",
+"type": "다시 쓰기",
+"saiten": false
+},
+{
+"id": "pr-11-13",
+"num": "11-13",
+"kind": "연습",
+"title": "연습 11-13",
+"type": "정리·결론 활용: 값 구하기, B",
+"saiten": false
+},
+{
+"id": "pr-11-14",
+"num": "11-14",
+"kind": "연습",
+"title": "연습 11-14",
+"type": "서술 증명, B",
+"saiten": true
+},
+{
+"id": "pr-11-18",
+"num": "11-18",
+"kind": "연습",
+"title": "연습 11-18",
+"type": "서술 증명, C",
+"saiten": true
+},
+{
+"id": "ex-11-10",
+"num": "11-10",
+"kind": "예제",
+"title": "예제 11-10 ｜ [답안 읽기] 定理 5.5.3의 답안 ★★★ 핵심 (교재 定理 5.5.3)",
+"type": "",
+"saiten": true
+},
+{
+"id": "ex-11-10B",
+"num": "11-10B",
+"kind": "예제",
+"title": "예제 11-10B ｜ [틀 채우기] 일반의 $p,q>0$으로 넓히는 걸음 ★★☆",
+"type": "",
+"saiten": true
+},
+{
+"id": "ex-11-10C",
+"num": "11-10C",
+"kind": "예제",
+"title": "예제 11-10C ｜ [생각 잇기] $\\Gamma\\bigl(\\frac12\\bigr)=\\sqrt\\pi$를 定理 5.5.3에서 ★★☆",
+"type": "",
+"saiten": true
+},
+{
+"id": "ex-11-10D",
+"num": "11-10D",
+"kind": "예제",
+"title": "예제 11-10D ｜ [백지 쓰기] 삼각형으로 보이는 $\\Gamma(p)\\Gamma(q)=\\Gamma(p+q)B(p,q)$ ★★★ 심화",
+"type": "",
+"saiten": true
+},
+{
+"id": "ex-11-10E",
+"num": "11-10E",
+"kind": "예제",
+"title": "예제 11-10E ｜ [방침 세우기] 세 가지 증명의 방침 ★★☆",
+"type": "",
+"saiten": true
+},
+{
+"id": "ex-11-11",
+"num": "11-11",
+"kind": "예제",
+"title": "예제 11-11 ｜ [정리·결론 활용: 값 구하기] 베타함수의 값 ★☆☆ 핵심",
+"type": "",
+"saiten": false
+},
+{
+"id": "pr-11-19",
+"num": "11-19",
+"kind": "연습",
+"title": "연습 11-19",
+"type": "다시 쓰기",
+"saiten": false
+},
+{
+"id": "pr-11-21",
+"num": "11-21",
+"kind": "연습",
+"title": "연습 11-21",
+"type": "서술 증명, B",
+"saiten": true
+},
+{
+"id": "ex-11-12",
+"num": "11-12",
+"kind": "예제",
+"title": "예제 11-12 ｜ [정리·결론 활용: 값 구하기] $\\int_0^{\\pi/2}\\sin^3\\theta\\cos^4\\theta\\,d\\theta$ ★☆☆ 핵심 (교재 例題 5.5.1)",
+"type": "",
+"saiten": false
+},
+{
+"id": "ex-11-12A",
+"num": "11-12A",
+"kind": "예제",
+"title": "예제 11-12A ｜ [정리·결론 활용: 값 구하기] 삼각함수의 거듭제곱 네 개 ★★☆ 핵심 (교재 問題 5.5-1)",
+"type": "",
+"saiten": false
+},
+{
+"id": "ex-11-13",
+"num": "11-13",
+"kind": "예제",
+"title": "예제 11-13 ｜ [정리·결론 활용: 값 구하기] 치환하여 베타함수·감마함수로 ★★☆ 핵심 (교재 問題 5.5-2)",
+"type": "",
+"saiten": false
+},
+{
+"id": "ex-11-14A",
+"num": "11-14A",
+"kind": "예제",
+"title": "예제 11-14A ｜ [정리·결론 활용: 값 구하기] 감마함수로 나타내기 ★★☆ 핵심 (교재 問題 5.5-3)",
+"type": "",
+"saiten": false
+},
+{
+"id": "pr-11-27",
+"num": "11-27",
+"kind": "연습",
+"title": "연습 11-27",
+"type": "다시 쓰기",
+"saiten": false
+},
+{
+"id": "pr-11-29",
+"num": "11-29",
+"kind": "연습",
+"title": "연습 11-29",
+"type": "정리·결론 활용: 값 구하기, B",
+"saiten": false
+},
+{
+"id": "pr-11-30",
+"num": "11-30",
+"kind": "연습",
+"title": "연습 11-30",
+"type": "정리·결론 활용: 값 구하기, B",
+"saiten": false
+},
+{
+"id": "pr-11-31",
+"num": "11-31",
+"kind": "연습",
+"title": "연습 11-31",
+"type": "정리·결론 활용: 값 구하기, B",
+"saiten": false
+},
+{
+"id": "pr-11-32",
+"num": "11-32",
+"kind": "연습",
+"title": "연습 11-32",
+"type": "서술 증명, B",
+"saiten": true
+},
+{
+"id": "ex-11-18",
+"num": "11-18",
+"kind": "예제",
+"title": "예제 11-18 ｜ [정리·결론 활용: 값 구하기] 상보공식으로 구하는 적분 ★★☆ 핵심 (교재 問題 5.5-4)",
+"type": "",
+"saiten": false
+},
+{
+"id": "ex-11-19",
+"num": "11-19",
+"kind": "예제",
+"title": "예제 11-19 ｜ [생각 잇기] $\\bigl(\\int_0^{\\pi/2}\\sqrt{\\sin\\theta}\\,d\\theta\\bigr)\\bigl(\\int_0^{\\pi/2}\\frac{d\\theta}{\\sqrt{\\sin\\theta}}\\bigr)=\\pi$ ★★☆ 핵심 (교재 問題 5.5-5)",
+"type": "",
+"saiten": true
+},
+{
+"id": "ex-11-19A",
+"num": "11-19A",
+"kind": "예제",
+"title": "예제 11-19A ｜ [백지 쓰기] $\\bigl(\\int_0^{\\pi/2}\\sin^a\\theta\\,d\\theta\\bigr)\\bigl(\\int_0^{\\pi/2}\\sin^{a+1}\\theta\\,d\\theta\\bigr)=\\frac{\\pi}{2(a+1)}$ ★★★",
+"type": "",
+"saiten": true
+},
+{
+"id": "pr-11-37",
+"num": "11-37",
+"kind": "연습",
+"title": "연습 11-37",
+"type": "다시 쓰기",
+"saiten": false
+},
+{
+"id": "pr-11-39",
+"num": "11-39",
+"kind": "연습",
+"title": "연습 11-39",
+"type": "정리·결론 활용: 값 구하기, B",
+"saiten": false
+},
+{
+"id": "pr-11-40",
+"num": "11-40",
+"kind": "연습",
+"title": "연습 11-40",
+"type": "서술 증명, B",
+"saiten": true
+},
+{
+"id": "ex-11-20D",
+"num": "11-20D",
+"kind": "예제",
+"title": "예제 11-20D ｜ [정의·부정 쓰기] ‘광의적분가능하지 않다’를 쓰기 ★★☆",
+"type": "",
+"saiten": false
+},
+{
+"id": "ex-11-20E",
+"num": "11-20E",
+"kind": "예제",
+"title": "예제 11-20E ｜ [번역: 사고→수학·답안] 근사열과 그 극한 ★☆☆",
+"type": "",
+"saiten": true
+},
+{
+"id": "ex-11-20F",
+"num": "11-20F",
+"kind": "예제",
+"title": "예제 11-20F ｜ [번역: 답안→사고·수학] 定理 5.5.6을 쓰는 답안 읽기 ★☆☆",
+"type": "",
+"saiten": true
+},
+{
+"id": "ex-11-22B",
+"num": "11-22B",
+"kind": "예제",
+"title": "예제 11-22B ｜ [계산: 값·범위 구하기] 여러 가지 광의중적분 ★★☆",
+"type": "",
+"saiten": false
+},
+{
+"id": "ex-11-23",
+"num": "11-23",
+"kind": "예제",
+"title": "예제 11-23 ｜ [답안 읽기] $\\iint_Qx^2e^{-(x^2+y^2)}dxdy$의 답안 ★★☆ 핵심 (교재 問題 5.5-6 (2))",
+"type": "",
+"saiten": true
+},
+{
+"id": "ex-11-23A",
+"num": "11-23A",
+"kind": "예제",
+"title": "예제 11-23A ｜ [틀 채우기] $\\iint_{\\mathbb{R}^2}\\frac{dxdy}{(1+x^2+y^2)^2}=\\pi$ ★★☆",
+"type": "",
+"saiten": true
+},
+{
+"id": "ex-11-23B",
+"num": "11-23B",
+"kind": "예제",
+"title": "예제 11-23B ｜ [백지 쓰기] $\\iint_{x,y\\geqq1}\\frac{xy}{(x^2+y^2)^3}dxdy$ ★★☆ 핵심 (교재 問題 5.5-6 (1))",
+"type": "",
+"saiten": true
+},
+{
+"id": "pr-11-44",
+"num": "11-44",
+"kind": "연습",
+"title": "연습 11-44",
+"type": "다시 쓰기",
+"saiten": false
+},
+{
+"id": "pr-11-48",
+"num": "11-48",
+"kind": "연습",
+"title": "연습 11-48",
+"type": "서술 증명, B",
+"saiten": true
+},
+{
+"id": "pr-11-49",
+"num": "11-49",
+"kind": "연습",
+"title": "연습 11-49",
+"type": "서술 증명, B",
+"saiten": true
+},
+{
+"id": "pr-11-54",
+"num": "11-54",
+"kind": "연습",
+"title": "연습 11-54",
+"type": "다시 쓰기",
+"saiten": false
+},
+{
+"id": "pr-11-61",
+"num": "11-61",
+"kind": "연습",
+"title": "연습 11-61",
+"type": "시간 세트 3, B~C: 40분. 교재 問題 5.5의 꼴에 증명을 더한 것",
+"saiten": false
+}
+]
+}
