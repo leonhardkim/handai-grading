@@ -1,0 +1,290 @@
+{
+"volume": "기초해석학 기말 7-9장 누차적분과 중적분의 변수변환",
+"order": 70,
+"chapter": "9",
+"title": "중적분의 변수변환: 2차원의 경우 (重積分の変数変換：2 次元の場合)",
+"subject": "kiso_kaiseki",
+"dir": "an-9",
+"cards": [
+{
+"id": "ex-9-2A",
+"num": "9-2A",
+"kind": "예제",
+"title": "예제 9-2A ｜ [계산: 값·범위 구하기] 새 변수가 먼저 주어졌을 때: 두 방법 ★☆☆ 핵심",
+"type": "",
+"saiten": false
+},
+{
+"id": "ex-9-2C",
+"num": "9-2C",
+"kind": "예제",
+"title": "예제 9-2C ｜ [번역: 사고→수학·답안] 야코비안과 배율 ★☆☆",
+"type": "",
+"saiten": true
+},
+{
+"id": "ex-9-2D",
+"num": "9-2D",
+"kind": "예제",
+"title": "예제 9-2D ｜ [번역: 답안→사고·수학] 답안의 한 줄을 읽기 ★☆☆",
+"type": "",
+"saiten": true
+},
+{
+"id": "ex-9-2E",
+"num": "9-2E",
+"kind": "예제",
+"title": "예제 9-2E ｜ [번역: 부정] ‘$W$에서 $J\\neq0$’과 ‘$W$에서 1대1’의 부정 ★☆☆",
+"type": "",
+"saiten": true
+},
+{
+"id": "ex-9-9",
+"num": "9-9",
+"kind": "예제",
+"title": "예제 9-9 ｜ [답안 읽기] $\\iint_D(x-y)e^{x+y}\\,dxdy$ ★★☆ 핵심 (演習 No.9 (4), 교재 問題 5.2의 2 (1))",
+"type": "",
+"saiten": true
+},
+{
+"id": "ex-9-9B",
+"num": "9-9B",
+"kind": "예제",
+"title": "예제 9-9B ｜ [틀 채우기] $\\iint_D(x+y)e^{x-y}\\,dxdy$ ★☆☆",
+"type": "",
+"saiten": true
+},
+{
+"id": "ex-9-9C",
+"num": "9-9C",
+"kind": "예제",
+"title": "예제 9-9C ｜ [표현 고르기] 변수변환의 답안에 쓰는 표현 ★☆☆",
+"type": "",
+"saiten": true
+},
+{
+"id": "ex-9-9D",
+"num": "9-9D",
+"kind": "예제",
+"title": "예제 9-9D ｜ [생각 잇기] $\\iint_Dy\\sin(x+2y)\\,dxdy$ ★★☆",
+"type": "",
+"saiten": true
+},
+{
+"id": "ex-9-10",
+"num": "9-10",
+"kind": "예제",
+"title": "예제 9-10 ｜ [백지 쓰기] $\\iint_Dx\\cos(x+y)\\,dxdy$ ★★☆ 핵심 (演習 No.9 (5))",
+"type": "",
+"saiten": true
+},
+{
+"id": "ex-9-10A",
+"num": "9-10A",
+"kind": "예제",
+"title": "예제 9-10A ｜ [채점해 보기] 값이 맞은 답안 ★★☆",
+"type": "",
+"saiten": true
+},
+{
+"id": "ex-9-10B",
+"num": "9-10B",
+"kind": "예제",
+"title": "예제 9-10B ｜ [답안 고치기: 표현] 표현만 틀린 답안 ★★☆",
+"type": "",
+"saiten": true
+},
+{
+"id": "ex-9-10C",
+"num": "9-10C",
+"kind": "예제",
+"title": "예제 9-10C ｜ [정리·결론 활용: 값 구하기] 1차 변환의 닮은 문제 ★★☆",
+"type": "",
+"saiten": false
+},
+{
+"id": "pr-9-11",
+"num": "9-11",
+"kind": "연습",
+"title": "연습 9-11",
+"type": "다시 쓰기",
+"saiten": false
+},
+{
+"id": "pr-9-15",
+"num": "9-15",
+"kind": "연습",
+"title": "연습 9-15",
+"type": "정리·결론 활용: 값 구하기, B",
+"saiten": false
+},
+{
+"id": "pr-9-16",
+"num": "9-16",
+"kind": "연습",
+"title": "연습 9-16",
+"type": "정리·결론 활용: 값 구하기, B",
+"saiten": false
+},
+{
+"id": "ex-9-18",
+"num": "9-18",
+"kind": "예제",
+"title": "예제 9-18 ｜ [답안 읽기] $\\iint_D\\sqrt{a^2-x^2-y^2}\\,dxdy$ ★★☆ 핵심 (演習 No.9 (3), 교재 問題 5.2의 1 (2)의 변형)",
+"type": "",
+"saiten": true
+},
+{
+"id": "ex-9-19",
+"num": "9-19",
+"kind": "예제",
+"title": "예제 9-19 ｜ [백지 쓰기] $\\iint_D\\frac{dxdy}{(x^2+y^2)^m}$ ★★☆ 핵심 (演習 No.9 (1), 교재 問題 5.2의 1 (1))",
+"type": "",
+"saiten": true
+},
+{
+"id": "ex-9-20",
+"num": "9-20",
+"kind": "예제",
+"title": "예제 9-20 ｜ [생각 잇기] $\\iint_D\\frac{dxdy}{1+x^2+y^2}$, $0\\leqq x\\leqq y$ ★★☆ 핵심 (演習 No.9 (2))",
+"type": "",
+"saiten": true
+},
+{
+"id": "ex-9-21A",
+"num": "9-21A",
+"kind": "예제",
+"title": "예제 9-21A ｜ [정리·결론 활용: 값 구하기] 원점을 지나는 원 위의 적분 ★★☆ 핵심 (교재 問題 5.2의 1 (3))",
+"type": "",
+"saiten": false
+},
+{
+"id": "ex-9-23A",
+"num": "9-23A",
+"kind": "예제",
+"title": "예제 9-23A ｜ [정리·결론 활용: 값 구하기] 극방정식으로 주어진 곡선이 둘러싸는 넓이 ★★☆ 핵심 (교재 問題 5.2의 4 (1), (2), (3))",
+"type": "",
+"saiten": false
+},
+{
+"id": "ex-9-25",
+"num": "9-25",
+"kind": "예제",
+"title": "예제 9-25 ｜ [번역: 사고→수학·답안] 영역을 극좌표로 옮기는 문장 ★☆☆",
+"type": "",
+"saiten": true
+},
+{
+"id": "pr-9-25",
+"num": "9-25",
+"kind": "연습",
+"title": "연습 9-25",
+"type": "다시 쓰기",
+"saiten": false
+},
+{
+"id": "pr-9-28",
+"num": "9-28",
+"kind": "연습",
+"title": "연습 9-28",
+"type": "정리·결론 활용: 값 구하기, B",
+"saiten": false
+},
+{
+"id": "pr-9-29",
+"num": "9-29",
+"kind": "연습",
+"title": "연습 9-29",
+"type": "정리·결론 활용: 값 구하기, B",
+"saiten": false
+},
+{
+"id": "pr-9-33",
+"num": "9-33",
+"kind": "연습",
+"title": "연습 9-33",
+"type": "정리·결론 활용: 값 구하기, B",
+"saiten": false
+},
+{
+"id": "pr-9-41",
+"num": "9-41",
+"kind": "연습",
+"title": "연습 9-41",
+"type": "서술 증명, B",
+"saiten": true
+},
+{
+"id": "ex-9-27",
+"num": "9-27",
+"kind": "예제",
+"title": "예제 9-27 ｜ [백지 쓰기] $\\iint_Dx^2\\,dxdy$, $D$는 타원 ★★☆ 핵심 (演習 No.9 (6), 교재 問題 5.2의 2 (2))",
+"type": "",
+"saiten": true
+},
+{
+"id": "ex-9-30",
+"num": "9-30",
+"kind": "예제",
+"title": "예제 9-30 ｜ [답안 읽기] $\\iint_De^{x^2-2xy+5y^2}\\,dxdy$ ★★☆ 핵심 (演習 No.9 (7))",
+"type": "",
+"saiten": true
+},
+{
+"id": "ex-9-31",
+"num": "9-31",
+"kind": "예제",
+"title": "예제 9-31 ｜ [생각 잇기] $\\iint_D(x+y)^4\\,dxdy$ ★★☆ 핵심 (교재 問題 5.2의 2 (3))",
+"type": "",
+"saiten": true
+},
+{
+"id": "pr-9-43",
+"num": "9-43",
+"kind": "연습",
+"title": "연습 9-43",
+"type": "다시 쓰기",
+"saiten": false
+},
+{
+"id": "pr-9-46",
+"num": "9-46",
+"kind": "연습",
+"title": "연습 9-46",
+"type": "정리·결론 활용: 값 구하기, B",
+"saiten": false
+},
+{
+"id": "pr-9-50",
+"num": "9-50",
+"kind": "연습",
+"title": "연습 9-50",
+"type": "정리·결론 활용: 값 구하기, B",
+"saiten": false
+},
+{
+"id": "ex-9-35B",
+"num": "9-35B",
+"kind": "예제",
+"title": "예제 9-35B ｜ [백지 쓰기] $\\int_0^\\infty e^{-x^2}dx=\\frac{\\sqrt\\pi}{2}$의 답안 ★★★ 핵심",
+"type": "",
+"saiten": true
+},
+{
+"id": "pr-9-58",
+"num": "9-58",
+"kind": "연습",
+"title": "연습 9-58",
+"type": "다시 쓰기",
+"saiten": false
+},
+{
+"id": "pr-9-62",
+"num": "9-62",
+"kind": "연습",
+"title": "연습 9-62",
+"type": "서술 증명, B",
+"saiten": true
+}
+]
+}
